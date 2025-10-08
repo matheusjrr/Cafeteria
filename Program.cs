@@ -415,6 +415,7 @@ namespace Cafeteria.App
             {
                 Console.WriteLine("\nLista de Produtos Disponíveis:");
                 var produtos = ProdutoBLL.ListarProdutos();
+
                 if (produtos.Count == 0)
                 {
                     Console.WriteLine("Não há produtos cadastrados.");
@@ -425,13 +426,46 @@ namespace Cafeteria.App
                 foreach (var p in produtos)
                     Console.WriteLine($"ID: {p.Id} | Nome: {p.Nome} | Preço: R${p.Preco:F2}");
 
-                Console.Write("\nDigite o ID do produto (0 para encerrar): ");
-                if (!int.TryParse(Console.ReadLine(), out int produtoId)) continue;
-                if (produtoId == 0) break;
+                int produtoId;
 
-                Console.Write("Quantidade: ");
-                if (!int.TryParse(Console.ReadLine(), out int quantidade)) continue;
+                while (true)
+                {
+                    Console.Write("\nDigite o ID do produto (0 para encerrar): ");
 
+                    if (!int.TryParse(Console.ReadLine(), out produtoId))
+                    {
+                        Console.WriteLine("Valor inválido. Digite um número.");
+                        continue;
+                    }
+
+                    if (produtoId == 0)
+                        break;
+
+                    if (!produtos.Exists(p => p.Id == produtoId))
+                    {
+                        Console.WriteLine("Produto não encontrado. Digite um ID válido.");
+                        continue;
+                    }
+
+                    break;
+                }
+
+                if (produtoId == 0)
+                    break;
+
+                int quantidade;
+
+                while (true)
+                {
+                    Console.Write("Quantidade: ");
+                    if (!int.TryParse(Console.ReadLine(), out quantidade) || quantidade <= 0)
+                    {
+                        Console.WriteLine("Quantidade inválida. Digite um número maior que zero.");
+                        continue;
+                    }
+                    break;
+                }
+                
                 var produto = ProdutoBLL.GetProdutoById(produtoId);
                 PedidoItem item = new PedidoItem(0, 0, produtoId, quantidade, produto.Preco);
                 pedido.Itens.Add(item);

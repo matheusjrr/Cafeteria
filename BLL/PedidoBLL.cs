@@ -42,6 +42,17 @@ namespace Cafeteria.BLL
         {
             try
             {
+
+                decimal total = 0;
+
+
+                foreach(var item in pedido.Itens)
+                {
+                    total += item.Subtotal;
+                }
+
+                pedido.Total = total;
+
                 PedidoDAL.CreatePedido(pedido);
             }
             catch (Exception ex)
