@@ -1,0 +1,276 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\programas.c\\cafeteria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\dal\\produtodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:dal\\produtodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\dal\\pedidodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:dal\\pedidodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\dal\\generodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:dal\\generodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\bll\\produtobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:bll\\produtobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\bll\\pedidobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:bll\\pedidobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\bll\\generobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:bll\\generobll.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\pedido\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\pedido\\pedidoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\pedido\\statuspedidoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\pedido\\statuspedidoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\produto\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\produto\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\produto\\tipoprodutoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\produto\\tipoprodutoenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\pedido\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\pedido\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\ml\\genero\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:ml\\genero\\genero.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|c:\\users\\gabriel\\onedrive\\documentos\\\u00E1rea de trabalho\\matheus\\projetos\\csharp\\cafeteria\\cafeteria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{0055AE17-62C9-4823-A14C-0698D78F5D66}|Cafeteria.csproj|solutionrelative:cafeteria.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\biblioteca2025\\biblioteca2025\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "cafeteria.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\programas.c\\cafeteria.cs",
+              "RelativeDocumentMoniker": "..\\..\\programas.c\\cafeteria.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\programas.c\\cafeteria.cs",
+              "RelativeToolTip": "..\\..\\programas.c\\cafeteria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T00:29:07.085Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GeneroDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\GeneroDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\GeneroDAL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\GeneroDAL.cs",
+              "RelativeToolTip": "DAL\\GeneroDAL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:53:54.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProdutoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\ProdutoDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\ProdutoDAL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\ProdutoDAL.cs",
+              "RelativeToolTip": "DAL\\ProdutoDAL.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAAcwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:54:49.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PedidoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\PedidoDAL.cs",
+              "RelativeDocumentMoniker": "DAL\\PedidoDAL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\DAL\\PedidoDAL.cs",
+              "RelativeToolTip": "DAL\\PedidoDAL.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAwwOkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:55:41.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProdutoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\ProdutoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\ProdutoBLL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\ProdutoBLL.cs",
+              "RelativeToolTip": "BLL\\ProdutoBLL.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAIwGkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:04:38.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Produto\\Produto.cs",
+              "RelativeDocumentMoniker": "ML\\Produto\\Produto.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Produto\\Produto.cs",
+              "RelativeToolTip": "ML\\Produto\\Produto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:05:44.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TipoProdutoEnum.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Produto\\TipoProdutoEnum.cs",
+              "RelativeDocumentMoniker": "ML\\Produto\\TipoProdutoEnum.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Produto\\TipoProdutoEnum.cs",
+              "RelativeToolTip": "ML\\Produto\\TipoProdutoEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:21:15.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAM8AAAAAAAAAAAAYwNwBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T21:22:53.937Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GeneroBLL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\GeneroBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\GeneroBLL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\GeneroBLL.cs",
+              "RelativeToolTip": "BLL\\GeneroBLL.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:03:10.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "StatusPedidoEnum.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\StatusPedidoEnum.cs",
+              "RelativeDocumentMoniker": "ML\\Pedido\\StatusPedidoEnum.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\StatusPedidoEnum.cs",
+              "RelativeToolTip": "ML\\Pedido\\StatusPedidoEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:33:16.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoItem.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\PedidoItem.cs",
+              "RelativeDocumentMoniker": "ML\\Pedido\\PedidoItem.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\PedidoItem.cs",
+              "RelativeToolTip": "ML\\Pedido\\PedidoItem.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:32:56.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PedidoBLL.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\PedidoBLL.cs",
+              "RelativeDocumentMoniker": "BLL\\PedidoBLL.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\BLL\\PedidoBLL.cs",
+              "RelativeToolTip": "BLL\\PedidoBLL.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAwwFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:04:16.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Genero.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Genero\\Genero.cs",
+              "RelativeDocumentMoniker": "ML\\Genero\\Genero.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Genero\\Genero.cs",
+              "RelativeToolTip": "ML\\Genero\\Genero.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:05:09.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\Pedido.cs",
+              "RelativeDocumentMoniker": "ML\\Pedido\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\ML\\Pedido\\Pedido.cs",
+              "RelativeToolTip": "ML\\Pedido\\Pedido.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA1wCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T22:05:33.763Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Cafeteria.csproj",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\Cafeteria.csproj",
+              "RelativeDocumentMoniker": "Cafeteria.csproj",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\csharp\\Cafeteria\\Cafeteria.csproj",
+              "RelativeToolTip": "Cafeteria.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-28T23:02:22.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\biblioteca2025\\biblioteca2025\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\biblioteca2025\\biblioteca2025\\Program.cs",
+              "ToolTip": "C:\\Users\\Gabriel\\OneDrive\\Documentos\\\u00C1rea de Trabalho\\Matheus\\Projetos\\biblioteca2025\\biblioteca2025\\Program.cs",
+              "RelativeToolTip": "..\\..\\biblioteca2025\\biblioteca2025\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-28T23:00:05.389Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
