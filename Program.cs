@@ -109,8 +109,16 @@ namespace Cafeteria.App
             if (generos.Count == 0)
                 Console.WriteLine("Nenhum gênero cadastrado ainda. Que tal criar um novo?");
             else
+            {
+                Console.WriteLine("ID   | Nome                          | Descrição");
+                Console.WriteLine("-------------------------------------------------------");
+
                 foreach (var g in generos)
-                    Console.WriteLine($"ID: {g.Id} | Nome: {g.Nome} | Descrição: {g.Descricao}");
+                {
+                    string descricao = g.Descricao.Length > 40 ? g.Descricao.Substring(0, 40) + "..." : g.Descricao;
+                    Console.WriteLine($"{g.Id,-4} | {g.Nome,-30} | {descricao}");
+                }
+            }
 
             Console.WriteLine("\nPressione qualquer tecla para voltar.");
             Console.ReadKey();
@@ -203,10 +211,20 @@ namespace Cafeteria.App
             var produtos = ProdutoBLL.ListarProdutos();
 
             if (produtos.Count == 0)
-                Console.WriteLine("Nenhum produto cadastrado ainda.");
+            {
+                Console.WriteLine("Nenhum produto cadastrado.");
+            }
             else
+            {
+                Console.WriteLine("ID   | Nome                          | Preço     | Gênero");
+                Console.WriteLine("---------------------------------------------------------------");
+
                 foreach (var p in produtos)
-                    Console.WriteLine($"ID: {p.Id} | Nome: {p.Nome} | Preço: R${p.Preco:F2} | Gênero: {p.NomeGenero}");
+                {
+                    string nomeGenero = p.NomeGenero.Length > 35 ? p.NomeGenero.Substring(0, 35) + "..." : p.NomeGenero;
+                    Console.WriteLine($"{p.Id,-4} | {p.Nome,-30} | R${p.Preco,8:F2} | {nomeGenero}");
+                }
+            }
 
             Console.ReadKey();
         }
@@ -248,12 +266,9 @@ namespace Cafeteria.App
             Console.Write("Tipo de bebida (se aplicável): ");
             string tipoBebida = Console.ReadLine();
 
-            Console.Write("Caminho da imagem (opcional): ");
-            string imagemPath = Console.ReadLine();
-
             try
             {
-                ProdutoBLL.CriarProduto(nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, imagemPath, DateTime.Now);
+                ProdutoBLL.CriarProduto(nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, DateTime.Now);
                 Console.WriteLine("Produto criado com sucesso!");
             }
             catch (Exception ex)
@@ -370,7 +385,7 @@ namespace Cafeteria.App
                     Console.WriteLine("Itens:");
                     foreach (var item in pedido.Itens)
                         Console.WriteLine($"  Produto: {item.ProdutoNome} | Quantidade: {item.Quantidade} | Subtotal: R${item.Subtotal:F2}");
-                    Console.WriteLine("--------------------------------------");
+                    Console.WriteLine("-----------------------------------------------------------------------------------");
                 }
             }
             Console.ReadKey();

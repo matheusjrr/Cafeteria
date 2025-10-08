@@ -28,12 +28,10 @@ namespace Cafeteria.ML.Produto
 
         public string TipoBebida { get; set; }
 
-        public string ImagemPath { get; set; }
-
         public DateTime DataCadastro { get; set; }
 
 
-        public Produto(int id, string nome, decimal preco, TipoProdutoEnum tipo, string descricao, int generoId, bool temGluten, string tipoBebida, string imagemPath, DateTime dataCadastro)
+        public Produto(int id, string nome, decimal preco, TipoProdutoEnum tipo, string descricao, int generoId, bool temGluten, string tipoBebida, DateTime dataCadastro)
         {
             Id = id;
             Nome = nome;
@@ -43,7 +41,6 @@ namespace Cafeteria.ML.Produto
             GeneroId = generoId;
             TemGluten = temGluten;
             TipoBebida = tipoBebida;
-            ImagemPath = imagemPath;
             DataCadastro = dataCadastro;
         }
     }

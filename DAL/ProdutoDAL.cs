@@ -40,10 +40,9 @@ namespace Cafeteria.DAL
                         int generoId = Convert.ToInt32(reader["GeneroId"]);
                         bool temGluten = Convert.ToInt32(reader["TemGluten"]) == 1;
                         string tipoBebida = reader["TipoBebida"].ToString();
-                        string imagemPath = reader["ImagemPath"].ToString();
                         DateTime dataCadastro = Convert.ToDateTime(reader["DataCadastro"]);
 
-                        Produto produto = new Produto(id, nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, imagemPath, dataCadastro);
+                        Produto produto = new Produto(id, nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, dataCadastro);
                         produtos.Add(produto);
                     }
                 }
@@ -79,10 +78,9 @@ namespace Cafeteria.DAL
                             int GeneroId = Convert.ToInt32(reader["GeneroId"]);
                             bool TemGluten = Convert.ToInt32(reader["TemGluten"]) == 1;
                             string TipoBebida = reader["TipoBebida"].ToString();
-                            string ImagemPath = reader["ImagemPath"].ToString();
                             DateTime DataCadastro = Convert.ToDateTime(reader["DataCadastro"]);
 
-                            return new Produto(Id, Nome, Preco, Tipo, Descricao, GeneroId, TemGluten, TipoBebida, ImagemPath, DataCadastro);
+                            return new Produto(Id, Nome, Preco, Tipo, Descricao, GeneroId, TemGluten, TipoBebida, DataCadastro);
                         }
                     }
                 }
@@ -97,14 +95,14 @@ namespace Cafeteria.DAL
         }
 
         // Cria um novo produto
-        public static void CreateProduto(string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, string imagemPath, DateTime dataCadastro)
+        public static void CreateProduto(string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, DateTime dataCadastro)
         {
             try
             {
                 using (var connection = DbConnection())
                 using (var comando = new SQLiteCommand(@"
-                    INSERT INTO Produtos (Nome, Preco, Tipo, Descricao, GeneroId, TemGluten, TipoBebida, ImagemPath, DataCadastro)
-                    VALUES (@nome, @preco, @tipo, @descricao, @generoId, @temGluten, @tipoBebida, @imagemPath, @dataCadastro);
+                    INSERT INTO Produtos (Nome, Preco, Tipo, Descricao, GeneroId, TemGluten, TipoBebida, DataCadastro)
+                    VALUES (@nome, @preco, @tipo, @descricao, @generoId, @temGluten, @tipoBebida, @dataCadastro);
                 ", connection))
                 {
                     comando.Parameters.AddWithValue("@nome", nome);
@@ -114,7 +112,6 @@ namespace Cafeteria.DAL
                     comando.Parameters.AddWithValue("@generoId", generoId);
                     comando.Parameters.AddWithValue("@temGluten", temGluten ? 1 : 0);
                     comando.Parameters.AddWithValue("@tipoBebida", tipoBebida);
-                    comando.Parameters.AddWithValue("@imagemPath", imagemPath);
                     comando.Parameters.AddWithValue("@dataCadastro", dataCadastro);
 
                     comando.ExecuteNonQuery();
@@ -128,7 +125,7 @@ namespace Cafeteria.DAL
         }
 
         // Atualiza um produto existente
-        public static void UpdateProduto(int id, string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, string imagemPath, DateTime dataCadastro)
+        public static void UpdateProduto(int id, string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, DateTime dataCadastro)
         {
             try
             {
@@ -142,7 +139,6 @@ namespace Cafeteria.DAL
                         GeneroId = @generoId,
                         TemGluten = @temGluten,
                         TipoBebida = @tipoBebida,
-                        ImagemPath = @imagemPath,
                         DataCadastro = @dataCadastro
                     WHERE Id = @id;
                 ", connection))
@@ -155,7 +151,6 @@ namespace Cafeteria.DAL
                     comando.Parameters.AddWithValue("@generoId", generoId);
                     comando.Parameters.AddWithValue("@temGluten", temGluten ? 1 : 0);
                     comando.Parameters.AddWithValue("@tipoBebida", tipoBebida);
-                    comando.Parameters.AddWithValue("@imagemPath", imagemPath);
                     comando.Parameters.AddWithValue("@dataCadastro", dataCadastro);
 
                     comando.ExecuteNonQuery();

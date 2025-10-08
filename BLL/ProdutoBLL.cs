@@ -63,11 +63,11 @@ namespace Cafeteria.BLL
             }
         }
 
-        public static void CriarProduto(string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, string imagemPath, DateTime dataCadastro)
+        public static void CriarProduto(string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, DateTime dataCadastro)
         {
             try
             {
-                ProdutoDAL.CreateProduto(nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, imagemPath, dataCadastro);
+                ProdutoDAL.CreateProduto(nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, dataCadastro);
             }
             catch (Exception ex)
             {
@@ -75,11 +75,11 @@ namespace Cafeteria.BLL
             }
         }
 
-        public static void AtualizarProduto(int id, string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, string imagemPath, DateTime dataCadastro)
+        public static void AtualizarProduto(int id, string nome, decimal preco, int tipo, string descricao, int generoId, bool temGluten, string tipoBebida, DateTime dataCadastro)
         {
             try
             {
-                ProdutoDAL.UpdateProduto(id, nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, imagemPath, dataCadastro);
+                ProdutoDAL.UpdateProduto(id, nome, preco, tipo, descricao, generoId, temGluten, tipoBebida, dataCadastro);
             }
             catch (Exception ex)
             {
